@@ -51,3 +51,7 @@ The academy now includes a web app manifest, a branded app icon, an install cont
 4. On iPhone/iPad, open the site in Safari → Share → **Add to Home Screen**.
 
 After installation, the academy opens in its own app window and its cached learning files can load offline after the first successful visit. Browser support and install prompts vary by device. This is an installable web app, not a Play Store APK or a native iOS package.
+
+## Offline programming advisor
+
+The **المستشار البرمجي** tab searches a bundled local knowledge base and the academy's C++ lessons. It can answer common programming questions, explain pasted code line by line using simple static rules, and perform basic arithmetic. It makes no network requests and does not run submitted code. It is a local educational helper, not a general-purpose AI model, so it may not know every question. Unknown questions receive an honest fallback. Chat messages are not saved. After the PWA has been installed/visited online once and the updated service worker has cached its files, the advisor is available offline.
