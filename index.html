@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>CODE & ENGLISH ACADEMY</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">CE</span><span>CODE <i>&</i> ENGLISH<small>ACADEMY</small></span></a>
+    <div class="top-actions"><span id="streakLabel" class="pill">Your learning journey</span><button id="resetBtn" class="ghost" title="Reset local progress">Reset progress</button></div>
+  </header>
+  <main class="shell">
+    <section class="hero">
+      <div><p class="eyebrow">YOUR PERSONAL LEARNING CAMPUS</p><h1>Build skills.<br><span>Build real projects.</span></h1><p class="hero-copy">Learn C++ and English together, one proven step at a time.</p></div>
+      <div class="hero-stat"><strong id="overallPercent">0%</strong><span>ACADEMY PROGRESS</span><div class="progress-track"><div id="overallBar" class="progress-fill"></div></div></div>
+    </section>
+
+    <nav class="tabs" aria-label="Academy sections">
+      <button class="tab active" data-view="dashboard">Dashboard</button>
+      <button class="tab" data-view="curriculum">Levels</button>
+      <button class="tab" data-view="classroom">Classroom</button>
+      <button class="tab" data-view="projects">Projects</button>
+      <button class="tab" data-view="progress">My progress</button>
+    </nav>
+
+    <section id="dashboard" class="view active">
+      <div class="section-heading"><div><p class="eyebrow">STUDENT DASHBOARD</p><h2>Welcome back, learner.</h2></div><span class="pill success">Level 01 available</span></div>
+      <div class="track-grid">
+        <article class="track-card cpp-card"><div class="track-icon">&lt;/&gt;</div><p class="eyebrow">PROGRAMMING TRACK</p><h3>C++ Development</h3><p>From your first program to structured, tested applications.</p><div class="progress-track"><div id="cppBar" class="progress-fill blue"></div></div><small id="cppProgress">0% completed</small></article>
+        <article class="track-card english-card"><div class="track-icon">文</div><p class="eyebrow">LANGUAGE TRACK</p><h3>English Skills</h3><p>Vocabulary, grammar, reading, listening practice and speaking prompts.</p><div class="progress-track"><div id="engBar" class="progress-fill green"></div></div><small id="engProgress">0% completed</small></article>
+      </div>
+      <div class="two-col">
+        <article class="panel"><div class="panel-title"><div><p class="eyebrow">YOUR NEXT STEP</p><h3 id="nextTitle">Start Level 01</h3></div><span class="tag">60 min + 60 min</span></div><p id="nextDescription">Begin with programming foundations and English basics.</p><button class="primary" data-go="classroom">Open today's lesson <span>→</span></button></article>
+        <article class="panel"><p class="eyebrow">DAILY STUDY PLAN</p><h3>2 focused hours</h3><div class="schedule-row"><span><b class="dot blue-dot"></b> C++ lesson & practice</span><strong>40 min</strong></div><div class="schedule-row"><span><b class="dot green-dot"></b> English lesson & practice</span><strong>40 min</strong></div><div class="schedule-row"><span><b class="dot purple-dot"></b> Project work</span><strong>30 min</strong></div><div class="schedule-row"><span><b class="dot gold-dot"></b> Review</span><strong>10 min</strong></div></article>
+      </div>
+      <article class="panel notice"><b>How unlocking works</b><p>Complete both subjects, pass both quizzes with at least 80%, and finish the practical task to unlock the next level. Your progress is saved in this browser on this device.</p></article>
+    </section>
+
+    <section id="curriculum" class="view">
+      <div class="section-heading"><div><p class="eyebrow">THE ROADMAP</p><h2>Ten stages. One journey.</h2><p class="muted">Every stage combines C++, English and practical work.</p></div></div>
+      <div id="levelList" class="level-list"></div>
+    </section>
+
+    <section id="classroom" class="view">
+      <div class="section-heading"><div><p class="eyebrow">LESSON ROOM</p><h2 id="lessonHeading">Level 01 · Foundation</h2><p class="muted">Study the lesson, then complete its short check.</p></div><span id="lessonStatus" class="pill success">Available</span></div>
+      <div class="lesson-switch"><button class="lesson-tab active" data-subject="cpp">C++ Programming</button><button class="lesson-tab" data-subject="english">English</button></div>
+      <article class="lesson-panel" id="lessonContent"></article>
+      <article class="panel quiz-panel"><p class="eyebrow">KNOWLEDGE CHECK</p><h3 id="quizTitle">Quick quiz</h3><div id="quizContent"></div><button id="submitQuiz" class="primary">Submit answer</button><p id="quizFeedback" class="feedback" aria-live="polite"></p></article>
+      <article class="panel practical-panel"><p class="eyebrow">PRACTICAL TASK</p><h3 id="taskTitle">Your first task</h3><p id="taskText"></p><label class="checkline"><input type="checkbox" id="taskDone"> I completed this task and can explain what I did.</label><button id="saveTask" class="secondary">Save practical completion</button><p id="taskFeedback" class="feedback"></p></article>
+    </section>
+
+    <section id="projects" class="view">
+      <div class="section-heading"><div><p class="eyebrow">PROJECT STUDIO</p><h2>Learn by building.</h2><p class="muted">Small portfolio projects grow with your skills.</p></div></div>
+      <div id="projectList" class="project-grid"></div>
+      <article class="panel notice"><b>Real-world workflow</b><p>For each project: understand the problem, list requirements, plan inputs/process/outputs, build a small version, test normal and boundary cases, fix bugs, write a README, and present your work in English.</p></article>
+    </section>
+
+    <section id="progress" class="view">
+      <div class="section-heading"><div><p class="eyebrow">YOUR RECORD</p><h2>Progress & achievements</h2></div></div>
+      <div class="stats-grid"><article class="stat panel"><span>Unlocked levels</span><strong id="unlockedCount">1 / 10</strong></article><article class="stat panel"><span>Quiz passes</span><strong id="quizCount">0</strong></article><article class="stat panel"><span>Tasks completed</span><strong id="taskCount">0</strong></article></div>
+      <article class="panel"><h3>Level results</h3><div id="resultList"></div></article>
+      <p class="muted tiny">Progress uses browser localStorage. It is not synced between devices and is not an account or cloud backup.</p>
+    </section>
+    <footer><span>CODE & ENGLISH ACADEMY</span><span>Learn · Practice · Build · Explain</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
