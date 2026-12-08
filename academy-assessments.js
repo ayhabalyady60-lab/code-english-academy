@@ -72,6 +72,7 @@ cpp: [
 ["What should a professional demo explain?",["Problem, solution, features, and limitations","Only the code color","Only the project name","Nothing about the user"],0,"A good demo communicates value and is honest about limitations."],
 ["What is a capstone project?",["A substantial project demonstrating learned skills","A single comment","A compiler warning","A folder icon"],0,"A capstone combines skills in a meaningful project."]
 ],
+],
 english: [
 [
 ["Choose the correct sentence.",["I am a student.","I is a student.","I are student.","I be student."],0,"Use I am with the subject I."],
@@ -142,6 +143,7 @@ english: [
 ["What does limitation mean?",["قيد / محدودية","ميزة إضافية","تثبيت","مستخدم"],0,"Limitation means a constraint or limitation."],
 ["Which is a polite closing?",["Thank you for your time.","You finish now.","No question.","I not listen."],0,"Thank you for your time is a polite closing."],
 ["Choose a clear presentation sentence.",["We tested the main features.","We test yesterday features.","We is tested feature.","Tested we the."],0,"We tested the main features is correct."]
+]
 ]
 };
 const $=s=>document.querySelector(s);
