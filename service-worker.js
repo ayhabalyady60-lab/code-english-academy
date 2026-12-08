@@ -1,4 +1,4 @@
-const CACHE_NAME = "code-english-academy-v10";
+const CACHE_NAME = "code-english-academy-v11";
 const APP_FILES = [
   "./",
   "./index.html",
@@ -21,8 +21,8 @@ const APP_FILES = [
   "./code-walkthrough.js?v=stages-open-2",
   "./code-diagrams.css",
   "./code-diagrams.js",
-  "./programming-foundations.css",
-  "./programming-foundations.js?v=academy-path-19",
+  "./programming-foundations.css?v=academy-path-22",
+  "./programming-foundations.js?v=academy-path-22",
   "./offline-tutor.css",
   "./offline-tutor.js?v=academy-path-19",
   "./deep-programming-course.css?v=academy-path-21",
