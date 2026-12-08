@@ -18,7 +18,7 @@ assert.ok(!/href="https?:/.test(foundations),'programming lessons should not sen
 const nav=['dashboard','deep-programming-course','programming-foundations','arabic-academy','curriculum','classroom','projects','progress','offline-tutor'].map(x=>index.indexOf(`data-view="${x}"`));
 assert.ok(nav.every(x=>x>=0)&&nav.every((x,i)=>i===0||x>nav[i-1]),'navigation follows the learning path');
 assert.ok(index.includes('data-go="deep-programming-course"'));
-assert.ok(serviceWorker.includes('code-english-academy-v4')&&serviceWorker.includes('./deep-programming-course.js')&&serviceWorker.includes('./deep-programming-course.css'));
+assert.ok(serviceWorker.includes('code-english-academy-v5')&&serviceWorker.includes('./deep-programming-course.js')&&serviceWorker.includes('./deep-programming-course.css'));
 const context={document:{readyState:'loading',addEventListener(){}},window:{},localStorage:{getItem(){return null},setItem(){}},curriculum:[]};
 vm.runInNewContext(course,context);assert.equal(context.window.academyDeepLessons.length,19);
 vm.runInNewContext(tutor,context);
