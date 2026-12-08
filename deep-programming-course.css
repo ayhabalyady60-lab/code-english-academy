@@ -5,3 +5,5 @@
 .track-card.cpp-card{order:-1}
 
 @media(max-width:760px){.deep-chapters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-height:250px;overflow-y:auto;overflow-x:hidden;scroll-snap-type:none}.deep-chapters button{min-width:0;white-space:normal;font-size:11px;padding:8px;}}
+
+@media(max-width:760px){.deep-layout,.deep-chapters,.deep-lesson{min-width:0;width:100%;max-width:100%}.deep-chapters{grid-template-columns:repeat(2,minmax(0,1fr))}.deep-lesson>*{min-width:0}.deep-diagram-frame{max-width:100%;overflow-x:auto}}
