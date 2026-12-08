@@ -48,7 +48,7 @@
       <button class="tab" data-view="progress"><svg class="nav-icon" aria-hidden="true"><use href="#icon-progress"></use></svg>07 تقدمي</button>
       <button class="tab" data-view="offline-tutor"><svg class="nav-icon" aria-hidden="true"><use href="#icon-advisor"></use></svg>المستشار البرمجي · مساعدة</button>
     </nav>   <section id="dashboard" class="view active">
-      <div class="section-heading"><div><p class="eyebrow">STUDENT DASHBOARD</p><h2>Welcome back, learner.</h2></div><span class="pill success">Level 01 available</span></div>
+      <div class="section-heading"><div><p class="eyebrow">STUDENT DASHBOARD</p><h2>Welcome back, learner.</h2></div><span class="pill success">All 10 stages available</span></div>
       <div class="track-grid">
         <article class="track-card english-card"><div class="track-icon">文</div><p class="eyebrow">LANGUAGE SUPPORT</p><h3>Technical English</h3><p>احفظ تعريفات ومصطلحات البرمجة بالإنجليزية مع معناها وأمثلتها بالعربية.</p><div class="progress-track"><div id="engBar" class="progress-fill green"></div></div><small id="engProgress">0% completed</small></article>
         <article class="track-card cpp-card"><div class="track-icon">&lt;/&gt;</div><p class="eyebrow">START HERE · PROGRAMMING</p><h3>C++ from foundations to projects</h3><p>ابدأ من تعريف البرمجة، ثم اتبع الدروس والرسومات والأمثلة حتى الاختبار والمشروع.</p><div class="progress-track"><div id="cppBar" class="progress-fill blue"></div></div><small id="cppProgress">0% completed</small></article>
@@ -57,10 +57,10 @@
         <article class="panel"><div class="panel-title"><div><p class="eyebrow">YOUR NEXT STEP</p><h3 id="nextTitle">Start Level 01</h3></div><span class="tag">2 focused hours</span></div><p id="nextDescription">Start with English, then study C++ and practice.</p><button class="primary" data-go="deep-programming-course">ابدأ الدرس 01: ما هي البرمجة؟ <span>→</span></button></article>
         <article class="panel"><p class="eyebrow">DAILY STUDY PLAN</p><h3>2 focused hours</h3><div class="schedule-row"><span><b class="dot green-dot"></b> English lesson & practice</span><strong>45 min</strong></div><div class="schedule-row"><span><b class="dot blue-dot"></b> C++ lesson & practice</span><strong>45 min</strong></div><div class="schedule-row"><span><b class="dot purple-dot"></b> Project work</span><strong>20 min</strong></div><div class="schedule-row"><span><b class="dot gold-dot"></b> Review & speaking</span><strong>10 min</strong></div></article>
       </div>
-      <article class="panel notice"><b>How learning works</b><p>English comes first: learn the words, understand the sentence with Arabic support, practise easy English, then gradually rely less on translation. Complete both subject checks and the practical task to unlock the next level. Progress is saved in this browser on this device.</p></article>
+      <article class="panel notice"><b>How learning works</b><p>English comes first: learn the words, understand the sentence with Arabic support, practise easy English, then gradually rely less on translation. كل المراحل مفتوحة للدراسة. أكمل الاختبارات والمشروعات لتتابع تقدمك؛ ويُحفظ محليًا على هذا الجهاز.</p></article>
     </section>
     <section id="curriculum" class="view">
-      <div class="section-heading"><div><p class="eyebrow">THE ROADMAP</p><h2>Ten stages. One journey.</h2><p class="muted">English first, C++ second, practical work every stage.</p></div></div>
+      <div class="section-heading"><div><p class="eyebrow">THE ROADMAP</p><h2>Ten stages. One journey.</h2><p class="muted">البرمجة أولًا، ثم المصطلحات الإنجليزية والتطبيق العملي.</p></div></div>
       <div id="levelList" class="level-list"></div>
     </section>
     <section id="classroom" class="view">
@@ -77,13 +77,13 @@
     </section>
     <section id="progress" class="view">
       <div class="section-heading"><div><p class="eyebrow">YOUR RECORD</p><h2>Progress & achievements</h2></div></div>
-      <div class="stats-grid"><article class="stat panel"><span>Unlocked levels</span><strong id="unlockedCount">1 / 10</strong></article><article class="stat panel"><span>Quiz passes</span><strong id="quizCount">0</strong></article><article class="stat panel"><span>Tasks completed</span><strong id="taskCount">0</strong></article></div>
+      <div class="stats-grid"><article class="stat panel"><span>Available levels</span><strong id="unlockedCount">10 / 10</strong></article><article class="stat panel"><span>Quiz passes</span><strong id="quizCount">0</strong></article><article class="stat panel"><span>Tasks completed</span><strong id="taskCount">0</strong></article></div>
       <article class="panel"><h3>Level results</h3><div id="resultList"></div></article>
       <p class="muted tiny">Progress uses browser localStorage. It is not synced between devices and is not an account or cloud backup.</p>
     </section>
     <footer><span>CODE & ENGLISH ACADEMY</span><span>Learn · Practise · Build · Explain</span></footer>
   </main>
-  <script src="app.js"></script>
+  <script src="app.js?v=stages-open-1"></script>
   <script src="english-coach.js"></script>
   <script src="academy-plus.js"></script>
   <script src="academy-assessments.js"></script>
