@@ -37,23 +37,24 @@
       <div class="hero-stat"><strong id="overallPercent">0%</strong><span>ACADEMY PROGRESS</span><div class="progress-track"><div id="overallBar" class="progress-fill"></div></div></div>
     </section>
 <svg class="icon-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><symbol id="icon-dashboard" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M5 10v10h14V10M9 20v-6h6v6"/></symbol><symbol id="icon-foundations" viewBox="0 0 24 24"><path d="M4 5.5A3.5 3.5 0 0 1 7.5 2H20v17H7.5A3.5 3.5 0 0 0 4 22zM4 5.5V22M8 6h8M8 10h8M8 14h5"/></symbol><symbol id="icon-course" viewBox="0 0 24 24"><path d="M4 4h16v12H4zM8 20h8M12 16v4M8 9l2.5 2.5L16 6"/></symbol><symbol id="icon-advisor" viewBox="0 0 24 24"><path d="M12 3a8 8 0 0 0-8 8v4a3 3 0 0 0 3 3h1v-6H7a8 8 0 0 1 10-7M16 12h1v6h-1a8 8 0 0 1-7 4M17 11a8 8 0 0 0-8-8M19 10a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3h-2v-8z"/><path d="M10 10h.01M14 10h.01M10 14h4"/></symbol><symbol id="icon-levels" viewBox="0 0 24 24"><path d="M4 5h16v14H4zM8 9h2M14 9h2M8 13h2M14 13h2M8 17h8"/></symbol><symbol id="icon-classroom" viewBox="0 0 24 24"><path d="M3 4h18v13H3zM8 21h8M12 17v4M10 8l5 2.5-5 2.5z"/></symbol><symbol id="icon-projects" viewBox="0 0 24 24"><path d="M4 6h6l2 2h8v11H4zM8 13h8M8 16h5"/></symbol><symbol id="icon-progress" viewBox="0 0 24 24"><path d="M4 20V4M4 20h17M7 16l4-4 3 2 6-7"/></symbol></svg>
-    <nav class="tabs" aria-label="Academy sections">
-      <button class="tab active" data-view="dashboard"><svg class="nav-icon" aria-hidden="true"><use href="#icon-dashboard"></use></svg>Dashboard</button>
-      <button class="tab" data-view="programming-foundations"><svg class="nav-icon" aria-hidden="true"><use href="#icon-foundations"></use></svg>أساسيات البرمجة</button>
-      <button class="tab" data-view="deep-programming-course"><svg class="nav-icon" aria-hidden="true"><use href="#icon-course"></use></svg>الشرح الكامل والرسومات</button>
-      <button class="tab" data-view="offline-tutor"><svg class="nav-icon" aria-hidden="true"><use href="#icon-advisor"></use></svg>المستشار البرمجي</button>
-      <button class="tab" data-view="curriculum"><svg class="nav-icon" aria-hidden="true"><use href="#icon-levels"></use></svg>Levels</button>
-      <button class="tab" data-view="classroom"><svg class="nav-icon" aria-hidden="true"><use href="#icon-classroom"></use></svg>Classroom</button>
-      <button class="tab" data-view="projects"><svg class="nav-icon" aria-hidden="true"><use href="#icon-projects"></use></svg>Projects</button>
-      <button class="tab" data-view="progress"><svg class="nav-icon" aria-hidden="true"><use href="#icon-progress"></use></svg>My progress</button>
-    </nav>    <section id="dashboard" class="view active">
+    <nav class="tabs" aria-label="مسار الأكاديمية — ابدأ بالشرح ثم طبّق">
+      <button class="tab active" data-view="dashboard"><svg class="nav-icon" aria-hidden="true"><use href="#icon-dashboard"></use></svg>الرئيسية</button>
+      <button class="tab" data-view="deep-programming-course"><svg class="nav-icon" aria-hidden="true"><use href="#icon-course"></use></svg>01 ابدأ الشرح الكامل</button>
+      <button class="tab" data-view="programming-foundations"><svg class="nav-icon" aria-hidden="true"><use href="#icon-foundations"></use></svg>02 الأساسيات والتعريفات</button>
+      <button class="tab" data-view="arabic-academy"><svg class="nav-icon" aria-hidden="true"><use href="#icon-foundations"></use></svg>03 قاموس الجامعة عربي + English</button>
+      <button class="tab" data-view="curriculum"><svg class="nav-icon" aria-hidden="true"><use href="#icon-levels"></use></svg>04 المستويات والتدريب</button>
+      <button class="tab" data-view="classroom"><svg class="nav-icon" aria-hidden="true"><use href="#icon-classroom"></use></svg>05 قاعة الدرس</button>
+      <button class="tab" data-view="projects"><svg class="nav-icon" aria-hidden="true"><use href="#icon-projects"></use></svg>06 المشروعات</button>
+      <button class="tab" data-view="progress"><svg class="nav-icon" aria-hidden="true"><use href="#icon-progress"></use></svg>07 تقدمي</button>
+      <button class="tab" data-view="offline-tutor"><svg class="nav-icon" aria-hidden="true"><use href="#icon-advisor"></use></svg>المستشار البرمجي · مساعدة</button>
+    </nav>   <section id="dashboard" class="view active">
       <div class="section-heading"><div><p class="eyebrow">STUDENT DASHBOARD</p><h2>Welcome back, learner.</h2></div><span class="pill success">Level 01 available</span></div>
       <div class="track-grid">
         <article class="track-card english-card"><div class="track-icon">文</div><p class="eyebrow">START HERE</p><h3>English First</h3><p>Understand simple English, learn useful words, then read and answer questions without translating every sentence.</p><div class="progress-track"><div id="engBar" class="progress-fill green"></div></div><small id="engProgress">0% completed</small></article>
         <article class="track-card cpp-card"><div class="track-icon">&lt;/&gt;</div><p class="eyebrow">SECOND TRACK</p><h3>C++ Development</h3><p>Use your growing English skills while learning programming and building real projects.</p><div class="progress-track"><div id="cppBar" class="progress-fill blue"></div></div><small id="cppProgress">0% completed</small></article>
       </div>
       <div class="two-col">
-        <article class="panel"><div class="panel-title"><div><p class="eyebrow">YOUR NEXT STEP</p><h3 id="nextTitle">Start Level 01</h3></div><span class="tag">2 focused hours</span></div><p id="nextDescription">Start with English, then study C++ and practice.</p><button class="primary" data-go="programming-foundations">ابدأ هنا: ما هي البرمجة؟ <span>→</span></button></article>
+        <article class="panel"><div class="panel-title"><div><p class="eyebrow">YOUR NEXT STEP</p><h3 id="nextTitle">Start Level 01</h3></div><span class="tag">2 focused hours</span></div><p id="nextDescription">Start with English, then study C++ and practice.</p><button class="primary" data-go="deep-programming-course">ابدأ الدرس 01: ما هي البرمجة؟ <span>→</span></button></article>
         <article class="panel"><p class="eyebrow">DAILY STUDY PLAN</p><h3>2 focused hours</h3><div class="schedule-row"><span><b class="dot green-dot"></b> English lesson & practice</span><strong>45 min</strong></div><div class="schedule-row"><span><b class="dot blue-dot"></b> C++ lesson & practice</span><strong>45 min</strong></div><div class="schedule-row"><span><b class="dot purple-dot"></b> Project work</span><strong>20 min</strong></div><div class="schedule-row"><span><b class="dot gold-dot"></b> Review & speaking</span><strong>10 min</strong></div></article>
       </div>
       <article class="panel notice"><b>How learning works</b><p>English comes first: learn the words, understand the sentence with Arabic support, practise easy English, then gradually rely less on translation. Complete both subject checks and the practical task to unlock the next level. Progress is saved in this browser on this device.</p></article>
