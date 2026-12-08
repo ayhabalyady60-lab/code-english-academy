@@ -1,4 +1,4 @@
-const CACHE_NAME = "code-english-academy-v7";
+const CACHE_NAME = "code-english-academy-v8";
 const APP_FILES = [
   "./",
   "./index.html",
@@ -24,7 +24,9 @@ const APP_FILES = [
   "./programming-foundations.css",
   "./programming-foundations.js?v=academy-path-19",
   "./offline-tutor.css",
-  "./offline-tutor.js?v=academy-path-19",\n  "./deep-programming-course.css",\n  "./deep-programming-course.js"
+  "./offline-tutor.js?v=academy-path-19",
+  "./deep-programming-course.css",
+  "./deep-programming-course.js"
 ];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_FILES)).then(() => self.skipWaiting()));
