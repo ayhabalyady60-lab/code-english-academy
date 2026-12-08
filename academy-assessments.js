@@ -173,7 +173,6 @@ function submit(e){
  const record=levelState(i),passed=score>=4;
  record[s+"Passed"]=passed;record[s+"Score"]=score*20;
  record[s+"Attempts"]=(record[s+"Attempts"]||0)+1;
- if(typeof passed==="boolean" && window.__cea_unused){} 
  if(passed && i<curriculum.length-1 && levelState(i).cppPassed && levelState(i).englishPassed && levelState(i).taskDone)state.unlocked=Math.max(state.unlocked,i+1);
  save();
  const review=questions.map((q,n)=>'<div class="answer-review '+(Number(answers[n].value)===q[2]?"correct":"incorrect")+'"><b>'+(n+1)+'. '+(Number(answers[n].value)===q[2]?"✓ Correct":"✗ Review")+'</b><p>'+q[3]+'</p></div>').join("");
