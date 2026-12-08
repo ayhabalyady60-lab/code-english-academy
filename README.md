@@ -55,3 +55,14 @@ After installation, the academy opens in its own app window and its cached learn
 ## Offline programming advisor
 
 The **المستشار البرمجي** tab searches a bundled local knowledge base and the academy's C++ lessons. It can answer common programming questions, explain pasted code line by line using simple static rules, and perform basic arithmetic. It makes no network requests and does not run submitted code. It is a local educational helper, not a general-purpose AI model, so it may not know every question. Unknown questions receive an honest fallback. Chat messages are not saved. After the PWA has been installed/visited online once and the updated service worker has cached its files, the advisor is available offline.
+
+
+## Expanded programming learning path
+
+The academy includes an ordered, offline nineteen-lesson C++ path. Each lesson contains a complete English definition, Arabic explanation, key terms, accessible SVG diagram, line-by-line code walkthrough, hand trace table, common bugs, and independent practice. Topics include algorithm design, the source/compiler/linker pipeline, data and I/O, conditions and switch, for/while/do-while and nested loops, functions and recursion, arrays and strings, pointers and references, class lifecycles, composition/inheritance/polymorphism, files, testing, debugging, the standard library, and projects. Learners progress with previous/next controls; lesson completion is stored locally.
+
+The offline advisor indexes these full lesson records along with the existing academy curriculum. It returns longer explanations, code walkthroughs, execution traces, common errors, and exercises for supported topics. It remains a local knowledge-base tutor; it does not use an unrestricted generative model, execute arbitrary submitted code, or send questions to a cloud service. Cloud progress sync remains disabled; local storage is the selected mode for now.
+
+Curriculum design was informed by public international and Egyptian course outlines, then rewritten as original bilingual explanations inside this academy: [Harvard CS50 programming notes](https://cs50.harvard.edu/ap/2022/curriculum/technology/notes/programming/), [ITI MaharaTech C++ OOP course](https://maharatech.gov.eg/course/view.php?id=2206&lang=en), and [Egypt 24's C++ fundamentals outline](https://eg-24.com/courses/fundamentals-of-programming-with-c/). No lesson in the academy sends learners to those sites.
+
+Run the lightweight content and integration checks with node verify-academy-updates.cjs.
