@@ -20,7 +20,7 @@
     let art='<svg class="learning-diagram" viewBox="0 0 700 220" role="img" aria-label="'+esc(title)+'"><title>'+esc(title)+'</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L0 6 L7 3 z"/></marker></defs>';
     if(index===2){
       art+='<path d="M350 15 L445 65 L350 115 L255 65 Z" class="decision"/><text x="350" y="70" text-anchor="middle" direction="rtl">هل الشرط صحيح؟</text>';
-      art+=arrow(255,65,145,65)+arrow(445,65,555,65)+rect(25,92,220,48,"نعم: نفذ الفرع")+rect(455,92,220,48,"لا: نفذ البديل");
+      art+='<path d="M255 65 H135 V92" class="diagram-arrow" marker-end="url(#arrow)"/><path d="M445 65 H565 V92" class="diagram-arrow" marker-end="url(#arrow)"/>'+rect(25,92,220,48,"نعم: نفذ الفرع")+rect(455,92,220,48,"لا: نفذ البديل");
     } else if(index===3){
       art+=rect(255,7,190,40,"تهيئة العداد")+'<path d="M350 55 L445 96 L350 137 L255 96 Z" class="decision"/><text x="350" y="101" text-anchor="middle" direction="rtl">هل يستمر التكرار؟</text>';
       art+=arrow(445,96,545,96)+rect(545,75,145,42,"جسم الحلقة")+arrow(620,117,620,155)+rect(515,160,180,40,"تحديث العداد")+'<path d="M515 180 C420 215 245 205 255 99" class="loop-arrow" marker-end="url(#arrow)"/>'+arrow(255,96,150,96)+rect(10,75,145,42,"انتهت الحلقة");
