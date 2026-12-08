@@ -1,4 +1,4 @@
-const CACHE_NAME = "code-english-academy-v6";
+const CACHE_NAME = "code-english-academy-v7";
 const APP_FILES = [
   "./",
   "./index.html",
