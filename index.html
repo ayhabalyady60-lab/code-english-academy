@@ -21,6 +21,10 @@
   <link rel="stylesheet" href="academy-assessments.css">
   <link rel="stylesheet" href="academy-arabic-mastery.css">
   <link rel="stylesheet" href="arabic-learning-track.css">
+  <link rel="stylesheet" href="code-walkthrough.css">
+  <link rel="stylesheet" href="code-diagrams.css">
+  <link rel="stylesheet" href="programming-foundations.css">
+  <link rel="stylesheet" href="offline-tutor.css">
 </head>
 <body>
   <header class="topbar">
@@ -34,6 +38,8 @@
     </section>
     <nav class="tabs" aria-label="Academy sections">
       <button class="tab active" data-view="dashboard">Dashboard</button>
+      <button class="tab" data-view="programming-foundations">أساسيات وتعريفات البرمجة</button>
+      <button class="tab" data-view="offline-tutor">المستشار البرمجي</button>
       <button class="tab" data-view="curriculum">Levels</button>
       <button class="tab" data-view="classroom">Classroom</button>
       <button class="tab" data-view="projects">Projects</button>
@@ -46,7 +52,7 @@
         <article class="track-card cpp-card"><div class="track-icon">&lt;/&gt;</div><p class="eyebrow">SECOND TRACK</p><h3>C++ Development</h3><p>Use your growing English skills while learning programming and building real projects.</p><div class="progress-track"><div id="cppBar" class="progress-fill blue"></div></div><small id="cppProgress">0% completed</small></article>
       </div>
       <div class="two-col">
-        <article class="panel"><div class="panel-title"><div><p class="eyebrow">YOUR NEXT STEP</p><h3 id="nextTitle">Start Level 01</h3></div><span class="tag">2 focused hours</span></div><p id="nextDescription">Start with English, then study C++ and practice.</p><button class="primary" data-go="classroom">Open today's lesson <span>→</span></button></article>
+        <article class="panel"><div class="panel-title"><div><p class="eyebrow">YOUR NEXT STEP</p><h3 id="nextTitle">Start Level 01</h3></div><span class="tag">2 focused hours</span></div><p id="nextDescription">Start with English, then study C++ and practice.</p><button class="primary" data-go="programming-foundations">ابدأ هنا: ما هي البرمجة؟ <span>→</span></button></article>
         <article class="panel"><p class="eyebrow">DAILY STUDY PLAN</p><h3>2 focused hours</h3><div class="schedule-row"><span><b class="dot green-dot"></b> English lesson & practice</span><strong>45 min</strong></div><div class="schedule-row"><span><b class="dot blue-dot"></b> C++ lesson & practice</span><strong>45 min</strong></div><div class="schedule-row"><span><b class="dot purple-dot"></b> Project work</span><strong>20 min</strong></div><div class="schedule-row"><span><b class="dot gold-dot"></b> Review & speaking</span><strong>10 min</strong></div></article>
       </div>
       <article class="panel notice"><b>How learning works</b><p>English comes first: learn the words, understand the sentence with Arabic support, practise easy English, then gradually rely less on translation. Complete both subject checks and the practical task to unlock the next level. Progress is saved in this browser on this device.</p></article>
@@ -81,6 +87,10 @@
   <script src="academy-assessments.js"></script>
   <script src="academy-arabic-mastery.js"></script>
   <script src="arabic-learning-track.js"></script>
+  <script src="code-walkthrough.js"></script>
+  <script src="code-diagrams.js"></script>
+  <script src="programming-foundations.js"></script>
+  <script src="offline-tutor.js"></script>
   <script src="pwa.js"></script>
 </body>
 </html>
