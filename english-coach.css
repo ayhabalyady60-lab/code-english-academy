@@ -1,0 +1,12 @@
+
+.english-coach{margin-top:22px;padding:20px;border:1px solid #315b50;border-radius:16px;background:linear-gradient(145deg,#102b2b,#111c2e);font-family:"Cairo","DM Sans",sans-serif}
+.coach-head h3{margin:3px 0 5px;font-size:21px;color:#eafff2}.coach-head p,.arabic-guide,.muted-guide{color:#c1d5ce;font-size:13px;line-height:1.9;margin:5px 0}
+.coach-step{font-size:10px;letter-spacing:.16em;color:#4ade80;font-weight:800}.coach-step-card{display:grid;grid-template-columns:34px 1fr;gap:10px;padding:15px 0;border-top:1px solid #28453f;margin-top:12px}
+.coach-number{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:#164b3b;color:#86efac;font-weight:800}
+.coach-step-card h4{margin:0 0 7px;color:#e8fff1;font-size:15px}.coach-word-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:10px}
+.coach-word{background:#142d2a;border:1px solid #2a5146;border-radius:10px;padding:10px;display:flex;flex-direction:column;gap:7px}.coach-word b{color:#fff;font-size:14px}.coach-word small{color:#8eaaa0;font-size:10px}.coach-meaning{color:#86efac;font-size:13px}
+.reveal-meaning,.reveal-line,.check-writing{border:1px solid #36735d;border-radius:8px;padding:7px 10px;background:#173d32;color:#b8f7d0;font-weight:700;cursor:pointer;font-size:11px;align-self:flex-start}
+.easy-english{font:600 16px/1.8 "DM Sans",sans-serif;color:#8ddcff;background:#0b1b2b;padding:12px;border-radius:9px;margin:8px 0}
+.practice-prompt{font:700 16px/1.7 "DM Sans",sans-serif;color:#f5d78c}.coach-answer{display:block;width:100%;max-width:440px;background:#0b1724;border:1px solid #38556a;border-radius:8px;padding:10px;color:#fff;margin:8px 0;font:14px "DM Sans",sans-serif}
+.writing-feedback{font-size:12px;color:#86efac;min-height:20px}.writing-feedback.bad{color:#fca5a5}.coach-footer{border-top:1px solid #28453f;padding-top:13px;color:#c5d8d1;font-size:12px;line-height:1.9}.meaning-hidden{display:none!important}
+@media(max-width:600px){.english-coach{padding:14px}.coach-step-card{grid-template-columns:28px 1fr}.coach-word-list{grid-template-columns:1fr}}
