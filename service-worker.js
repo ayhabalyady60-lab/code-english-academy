@@ -1,4 +1,4 @@
-const CACHE_NAME = "code-english-academy-v9";
+const CACHE_NAME = "code-english-academy-v10";
 const APP_FILES = [
   "./",
   "./index.html",
@@ -25,7 +25,7 @@ const APP_FILES = [
   "./programming-foundations.js?v=academy-path-19",
   "./offline-tutor.css",
   "./offline-tutor.js?v=academy-path-19",
-  "./deep-programming-course.css",
+  "./deep-programming-course.css?v=academy-path-21",
   "./deep-programming-course.js"
 ];
 self.addEventListener("install", event => {
