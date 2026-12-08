@@ -39,3 +39,15 @@ A mobile-friendly, dark-themed learning portal combining beginner C++ programmin
 
 ## Safety
 Never commit passwords, API keys, private tokens, or personal student data.
+
+
+## Install as an app (PWA)
+
+The academy now includes a web app manifest, a branded app icon, an install control, and a service worker for offline caching.
+
+1. Publish the repository with **GitHub Pages** over HTTPS (Settings → Pages → Deploy from a branch → main → / (root)).
+2. Open the published HTTPS site in Chrome or Edge on Android/desktop.
+3. Select **Install app** in the academy header, or use the browser menu → **Install app** / **Add to Home screen**.
+4. On iPhone/iPad, open the site in Safari → Share → **Add to Home Screen**.
+
+After installation, the academy opens in its own app window and its cached learning files can load offline after the first successful visit. Browser support and install prompts vary by device. This is an installable web app, not a Play Store APK or a native iOS package.
