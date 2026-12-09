@@ -20,6 +20,7 @@ A mobile-friendly, dark-themed learning portal combining beginner C++ programmin
 - Each stage requires both subject checks and a practical task.
 - Quizzes require 80% in a production system; this starter version uses one checkpoint question per subject, so the question must be answered correctly.
 - Project milestone checklist.
+- A browser-local C++ practice runner for supported beginner examples, with stdin, stdout, syntax errors, and a time limit. Code stays on the device.
 - Responsive dark interface for desktop and mobile.
 - Progress saved locally in the current browser with `localStorage`.
 
@@ -32,7 +33,7 @@ A mobile-friendly, dark-themed learning portal combining beginner C++ programmin
 
 ## Suggested next upgrades
 - Multi-question randomized exams with score thresholds.
-- Code editor and safe code execution environment.
+- Full C++ compiler support for advanced topics such as OOP, filesystem, and complete STL.
 - Accounts and cloud progress sync.
 - Audio-based listening and pronunciation practice.
 - Teacher/admin dashboard and downloadable certificates.
@@ -51,6 +52,10 @@ The academy now includes a web app manifest, a branded app icon, an install cont
 4. On iPhone/iPad, open the site in Safari → Share → **Add to Home Screen**.
 
 After installation, the academy opens in its own app window and its cached learning files can load offline after the first successful visit. Browser support and install prompts vary by device. This is an installable web app, not a Play Store APK or a native iOS package.
+
+## In-browser C++ practice runner
+
+The classroom includes an offline-capable practice editor powered by the JSCPP interpreter, with lesson example buttons, standard input/output, error messages, and a timeout. This is an educational subset interpreter, not a standards-complete C++ compiler: advanced OOP, filesystem, and some STL features are not supported. The interpreter is bundled locally and its license/attribution is in `JSCPP-LICENSE.txt`.
 
 ## Offline programming advisor
 
