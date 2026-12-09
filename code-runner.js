@@ -43,7 +43,7 @@
         const finish=(message,isError=false)=>{
           if(finished)return;finished=true;clearTimeout(timer);worker.terminate();run.disabled=false;
           let ending=message;
-          if(testMode&&!isError){const expectedText=panel.querySelector("#cppExpected").value.trimEnd();const passed=stdout.trimEnd()===expectedText;ending=(message?message+"\\n":"")+"اختبار المخرج: "+(passed?"ناجح ✓":"غير مطابق ✗")+"\\nالمتوقع: "+expectedText;state.textContent=passed?"نجح الاختبار":"المخرج غير مطابق";}else state.textContent=isError?"تعذّر التشغيل":"انتهى";
+          if(testMode&&!isError){const expectedText=panel.querySelector("#cppExpected").value.trimEnd();const passed=stdout.trimEnd()===expectedText;ending=(message?message+"\n":"")+"اختبار المخرج: "+(passed?"ناجح ✓":"غير مطابق ✗")+"\\nالمتوقع: "+expectedText;state.textContent=passed?"نجح الاختبار":"المخرج غير مطابق";}else state.textContent=isError?"تعذّر التشغيل":"انتهى";
           output.textContent=stdout+(ending?((stdout&&!stdout.endsWith("\n"))?"\n":"")+ending:"")||"لا يوجد إخراج.";
           testMode=false;
         };
