@@ -21,12 +21,17 @@
     const intro=panel.querySelector("p:not(.eyebrow)");
     if(intro)intro.textContent="شغّل أمثلة C++ الأساسية داخل المتصفح دون رفع الكود إلى خادم. يدعم المحرك جزءًا تعليميًا من C++؛ بعض ميزات OOP وSTL والملفات غير مدعومة.";
     const input=document.createElement("label");input.className="runner-input-wrap";input.innerHTML='بيانات الإدخال (stdin) — اكتب كل قيمة في سطر<textarea id="cppInput" rows="3" dir="ltr" spellcheck="false" aria-label="بيانات الإدخال"></textarea>';
+    const expected=document.createElement("label");expected.className="runner-input-wrap";expected.innerHTML='المخرج المتوقع (اختياري للاختبار)<textarea id="cppExpected" rows="2" dir="ltr" spellcheck="false" aria-label="المخرج المتوقع"></textarea>';
     const actions=panel.querySelector(".tool-actions");
     const run=document.createElement("button");run.type="button";run.id="runCpp";run.className="primary";run.textContent="▶ تشغيل الكود";
-    if(actions)actions.prepend(run);
+    const check=document.createElement("button");check.type="button";check.id="testCpp";check.className="secondary";check.textContent="✓ تشغيل ومقارنة بالمخرج المتوقع";
+    if(actions){actions.prepend(run);actions.insertBefore(check,run.nextSibling);}
     panel.insertBefore(input,actions);
+    panel.insertBefore(expected,actions);
     const result=document.createElement("section");result.className="runner-result";result.innerHTML='<div class="runner-result-head"><b>نتيجة التشغيل</b><span id="runnerState" aria-live="polite">جاهز</span></div><pre id="cppOutput" dir="ltr" aria-live="polite">اكتب كودًا أو اختر مثال درس ثم اضغط تشغيل.</pre>';
     panel.insertBefore(result,actions?.nextSibling||null);
+    let testMode=false;
+    check.addEventListener("click",()=>{if(!panel.querySelector("#cppExpected").value.trim()){panel.querySelector("#runnerState").textContent="أدخل المخرج المتوقع أولًا";panel.querySelector("#cppExpected").focus();return;}testMode=true;run.click();});
     run.addEventListener("click",()=>{
       const output=panel.querySelector("#cppOutput"),state=panel.querySelector("#runnerState");
       output.textContent="";state.textContent="يعمل…";run.disabled=true;
@@ -37,8 +42,10 @@
         let stdout="",finished=false;
         const finish=(message,isError=false)=>{
           if(finished)return;finished=true;clearTimeout(timer);worker.terminate();run.disabled=false;
-          output.textContent=stdout+(message?((stdout&&!stdout.endsWith("\n"))?"\n":"")+message:"")||"لا يوجد إخراج.";
-          state.textContent=isError?"تعذّر التشغيل":"انتهى";
+          let ending=message;
+          if(testMode&&!isError){const expectedText=panel.querySelector("#cppExpected").value.trimEnd();const passed=stdout.trimEnd()===expectedText;ending=(message?message+"\\n":"")+"اختبار المخرج: "+(passed?"ناجح ✓":"غير مطابق ✗")+"\\nالمتوقع: "+expectedText;state.textContent=passed?"نجح الاختبار":"المخرج غير مطابق";}else state.textContent=isError?"تعذّر التشغيل":"انتهى";
+          output.textContent=stdout+(ending?((stdout&&!stdout.endsWith("\n"))?"\n":"")+ending:"")||"لا يوجد إخراج.";
+          testMode=false;
         };
         const timer=setTimeout(()=>finish("تجاوز التنفيذ الحد الزمني؛ أوقفنا الكود لحماية الصفحة.",true),2500);
         worker.onmessage=event=>{
@@ -48,7 +55,7 @@
         };
         worker.onerror=event=>finish("خطأ في المشغّل: "+(event.message||"تعذر تحميل محرك C++."),true);
         worker.postMessage([id,"run",editor.value,panel.querySelector("#cppInput").value,{maxTimeout:1800}]);
-      }catch(error){if(worker)worker.terminate();run.disabled=false;state.textContent="تعذّر التشغيل";panel.querySelector("#cppOutput").textContent="لم يبدأ المحرك: "+error.message;}
+      }catch(error){if(worker)worker.terminate();run.disabled=false;testMode=false;state.textContent="تعذّر التشغيل";panel.querySelector("#cppOutput").textContent="لم يبدأ المحرك: "+error.message;}
     });
   }
   document.addEventListener("click",event=>{
