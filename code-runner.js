@@ -54,8 +54,7 @@
   document.addEventListener("click",event=>{
     const button=event.target.closest("[data-run-example]");
     if(button){
-      const idx=button.closest(".deep-lesson")?.querySelector(".eyebrow")?.textContent.match(/LESSON\s+(\d+)/i);
-      const code=idx&&samples[String(Number(idx[1]))];
+      const code=samples[String(Number(button.dataset.runExample))];
       if(!code){button.textContent="لا يتوفر مثال تشغيل لهذا الدرس في المحرك التعليمي؛ راجع تنبيه الدعم أعلاه.";return;}
       const tab=document.querySelector('.tab[data-view="classroom"]');if(tab)tab.click();
       setTimeout(()=>{mount();const editor=document.querySelector("#cppScratch");if(editor){editor.value=code;editor.focus();document.querySelector("#cppInput").value="";document.querySelector("#codePractice").scrollIntoView({behavior:"smooth",block:"center"});document.querySelector("#runnerState").textContent="تم تحميل مثال الدرس — اضغط تشغيل";}},120);
