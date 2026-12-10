@@ -1,15 +1,8 @@
-# OS / editor files
-.DS_Store
-Thumbs.db
+__pycache__/
+*.py[cod]
+*$py.class
+*.db
+*.sqlite3
+.env
 .vscode/
 .idea/
-
-# Local secrets and environment files
-.env
-.env.*
-!.env.example
-
-# Dependencies / build outputs (if added later)
-node_modules/
-dist/
-build/
